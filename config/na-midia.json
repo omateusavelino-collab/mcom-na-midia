@@ -1,0 +1,246 @@
+{
+  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares.",
+  "dias_padrao": 2,
+  "reter_dias": 120,
+  "max_itens": 400,
+  "consultas_google_news": [
+    "\"Ministério das Comunicações\"",
+    "\"ministro das Comunicações\"",
+    "\"Escolas Conectadas\"",
+    "\"Norte Conectado\"",
+    "\"TV 3.0\"",
+    "\"Computadores para Inclusão\"",
+    "\"CEP para Todos\"",
+    "\"Brasil Antenado\"",
+    "\"Wi-Fi Brasil\"",
+    "Fust conectividade",
+    "Infovia Norte Conectado"
+  ],
+  "feeds_diretos": [
+    {
+      "nome": "TELETIME",
+      "url": "https://teletime.com.br/feed/"
+    },
+    {
+      "nome": "Tele.Síntese",
+      "url": "https://telesintese.com.br/feed/"
+    },
+    {
+      "nome": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/feed/"
+    }
+  ],
+  "fontes": {
+    "gov.br": {
+      "nome": "Gov.br",
+      "tipo": "oficial",
+      "peso": 3
+    },
+    "agenciagov.ebc.com.br": {
+      "nome": "Agência Gov",
+      "tipo": "oficial",
+      "peso": 3
+    },
+    "agenciabrasil.ebc.com.br": {
+      "nome": "Agência Brasil",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "ebc.com.br": {
+      "nome": "EBC",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "senado.leg.br": {
+      "nome": "Agência Senado",
+      "tipo": "oficial",
+      "peso": 3
+    },
+    "camara.leg.br": {
+      "nome": "Agência Câmara",
+      "tipo": "oficial",
+      "peso": 3
+    },
+    "teletime.com.br": {
+      "nome": "TELETIME",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "telesintese.com.br": {
+      "nome": "Tele.Síntese",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "mobiletime.com.br": {
+      "nome": "Mobile Time",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "telaviva.com.br": {
+      "nome": "Tela Viva",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "convergenciadigital.com.br": {
+      "nome": "Convergência Digital",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "g1.globo.com": {
+      "nome": "g1",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "oglobo.globo.com": {
+      "nome": "O Globo",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "valor.globo.com": {
+      "nome": "Valor Econômico",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "globo.com": {
+      "nome": "Globo",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "folha.uol.com.br": {
+      "nome": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "estadao.com.br": {
+      "nome": "Estadão",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "cnnbrasil.com.br": {
+      "nome": "CNN Brasil",
+      "tipo": "imprensa",
+      "peso": 5
+    },
+    "poder360.com.br": {
+      "nome": "Poder360",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "correiobraziliense.com.br": {
+      "nome": "Correio Braziliense",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "metropoles.com": {
+      "nome": "Metrópoles",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "uol.com.br": {
+      "nome": "UOL",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "band.uol.com.br": {
+      "nome": "Band",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "exame.com": {
+      "nome": "Exame",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "infomoney.com.br": {
+      "nome": "InfoMoney",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "jota.info": {
+      "nome": "JOTA",
+      "tipo": "imprensa",
+      "peso": 4
+    },
+    "tecmundo.com.br": {
+      "nome": "TecMundo",
+      "tipo": "imprensa",
+      "peso": 3
+    },
+    "olhardigital.com.br": {
+      "nome": "Olhar Digital",
+      "tipo": "imprensa",
+      "peso": 3
+    },
+    "canaltech.com.br": {
+      "nome": "Canaltech",
+      "tipo": "imprensa",
+      "peso": 3
+    },
+    "tecnoblog.net": {
+      "nome": "Tecnoblog",
+      "tipo": "imprensa",
+      "peso": 3
+    }
+  },
+  "termos_fortes": [
+    "ministerio das comunicacoes",
+    "ministro das comunicacoes",
+    "mcom",
+    "escolas conectadas",
+    "norte conectado",
+    "computadores para inclusao",
+    "cep para todos",
+    "brasil antenado",
+    "wi-fi brasil",
+    "tv 3.0",
+    "tv 3,0",
+    "fust"
+  ],
+  "programas": {
+    "Escolas Conectadas": "escolas conectadas",
+    "Norte Conectado": "norte conectado|infovia",
+    "TV 3.0": "tv 3[.,]0",
+    "Computadores para Inclusão": "computadores para inclusao",
+    "CEP para Todos": "cep para todos",
+    "Brasil Antenado": "brasil antenado",
+    "Wi-Fi Brasil": "wi-fi brasil",
+    "Fust": "\\bfust\\b",
+    "Leilão 5G": "leilao do 5g|\\b5g\\b"
+  },
+  "positivos": "\\b(entreg|inaugur|lanc[ao]|lancament|anunci|ampli|expand|expans|conect[aeo]|leva internet|levar internet|internet chega|investe|investiment|libera|recorde|avanc|conclu|benefici|garant|assina|parceria|acordo|aprova|sancion|alcanc|premi|reconhec|ativa|implant|instal|moderniz|gratuit|chega|receb|cresce|crescimento|lider|destaque|novo programa|nova politica|habilit|universaliz|inclusao digital)",
+  "negativos": "\\b(critic|denunci|irregular|investiga|tcu|falha|atraso|atrasad|suspend|suspens|cancel|corte|contingenc|crise|polemic|fraude|cpi\\b|apagao|prejuizo|deficit|rombo|desvi|escandal|policia federal|operacao da pf|reclam|queixa|exoner|demit|demiss|greve|paralis|ameaca|vazament|multa|acao judicial|vet[ao]\\b|vetad|rejeit|derrot|recua|recuo|impasse|briga|cobranca|questiona|pane|instabilidade|interrup)",
+  "destaques": [
+    [
+      "Entrega",
+      "\\b(entreg|inaugur|ativa|implant|instal|chega|receb|conclu|leva internet|levar internet|internet chega)"
+    ],
+    [
+      "Investimento",
+      "\\b(investe|investiment|libera|recurso|milh|bilh)"
+    ],
+    [
+      "Aprovação",
+      "\\b(aprova|sancion|publica|assina|habilit)"
+    ],
+    [
+      "Anúncio",
+      "\\b(anunci|lanc[ao]|lancament|novo programa|nova politica)"
+    ],
+    [
+      "Reconhecimento",
+      "\\b(premi|reconhec|recorde|lider|destaque)"
+    ],
+    [
+      "Avanço",
+      "\\b(avanc|ampli|expand|expans|cresce|alcanc|universaliz)"
+    ]
+  ],
+  "areas": {
+    "radiodifusao": "\\b(tv 3[.,]0|radiodifus|brasil antenado|emissora|radio comunitar|outorga|canal digital|tv digital)",
+    "inclusao": "\\b(computadores para inclusao|escolas conectadas|inclusao digital|letramento|alfabetizacao digital|wi-fi brasil|ponto de internet|escola)",
+    "postal": "\\b(correios|cep para todos|\\bcep\\b|postal|encomenda)",
+    "internacional": "\\b(\\buit\\b|internacional|bilateral|g20|brics|mercosul|exterior|cabo submarino)",
+    "seguranca": "\\b(presidio|bloqueio de celular|seguranca publica|golpe|fraude digital)",
+    "telecom": "\\b(5g|4g|banda larga|fibra|infovia|norte conectado|fust|anatel|telecom|conectividade|antena|satelit|espectro|telebras|internet)"
+  }
+}

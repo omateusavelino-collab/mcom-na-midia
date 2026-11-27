@@ -1,0 +1,1 @@
+# IDs (ou trechos do link) de notícias aprovadas manualmente a partir de dados/na-midia-revisar.json — uma por linha

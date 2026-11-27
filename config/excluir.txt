@@ -1,0 +1,1 @@
+# IDs (ou trechos do link) de notícias que nunca devem aparecer — uma por linha
