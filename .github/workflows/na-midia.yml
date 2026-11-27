@@ -1,0 +1,50 @@
+name: Na Mídia - radar diário
+
+on:
+  schedule:
+    - cron: '0 10 * * *'   # todo dia às 7h (Brasília = UTC-3)
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: 'Quantos dias para trás buscar (use 30 na primeira vez)'
+        required: false
+        default: '2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: na-midia
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Coletar e classificar notícias
+        env:
+          DIAS: ${{ github.event.inputs.dias }}
+          # Opcional: modelo de linguagem compatível com a API OpenAI (Microsoft Foundry / Azure OpenAI)
+          LLM_URL: ${{ secrets.LLM_URL }}
+          LLM_KEY: ${{ secrets.LLM_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python scripts/na_midia.py
+
+      - name: Gravar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+          else
+            git commit -m "Na Mídia: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+            git push
+          fi
