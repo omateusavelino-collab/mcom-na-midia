@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T18:18-03:00",
+ "atualizado_em": "2026-11-27T18:28-03:00",
  "janela_dias": 2,
  "total": 18,
  "itens": [
@@ -9,7 +9,7 @@
    "hora": "12:14",
    "semana": "2026-11-23",
    "titulo": "Entidades e associações comunitárias de Palmas recebem 90 computadores",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkMtdVhoOXQ0UzcwYjg1NVU2WW9ueVJoOWI1Ul9vQVA3V3NjVFRBaERHWmdLRkwyZnR2dEVzSlVMY1BqQWlweU5ubGt6VUlCOWlndV91Nko4VGkzc1dma2ppU3E2d1VwUWV2dldXX0pfbFVCdlBiM2pmZUk5T3pHdkhVa1ZuYW1XSWRsYzB6LVFITDNFajVGVmNMSEwyeDluMUNfRndzOGdzb2xxTjdGWUdxZk5GWEVaY3AtTFVqVGFzeThScWw4cC1wTW1rbW5BRVpvdQ?oc=5",
+   "link": "https://www.palmas.to.gov.br/core/noticias/com-apoio-da-prefeitura-de-palmas-entidades-e-associacoes-comunitarias-recebem-90-computadores/",
    "veiculo": "Gov.br",
    "dominio": "gov.br",
    "tipo_fonte": "oficial",
@@ -19,7 +19,10 @@
    "destaque": "Entrega",
    "programa": "",
    "lide": "Matéria publicada em 27/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true,
+   "imagem": "https://www.palmas.to.gov.br/media/imagem/noticia/WhatsApp_Image_2026-11-27_at_10.23.18.webp",
+   "credito_imagem": "Fernanda Mendonça"
   },
   {
    "id": "c3c3082314",
@@ -109,7 +112,8 @@
    "destaque": "Investimento",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "dbeffc207a",
@@ -127,7 +131,8 @@
    "destaque": "Notícia",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "a051e5ac25",
@@ -145,25 +150,8 @@
    "destaque": "Investimento",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
-  },
-  {
-   "id": "36b81457b1",
-   "quando": "2026-11-26",
-   "hora": "07:11",
-   "semana": "2026-11-23",
-   "titulo": "CEP chega a 282 favelas e comunidades da Paraíba e beneficia quase 211 mil pessoas",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT21jLVZRQTZtVzBOb2o0VFQ1X3RUdXowd3FFcE45bEZGYUMtMGlFYVlBZk9WVVpLb2Jnb3dDZ2ppY2VCU1V0LUlfVC1nM3oza0J0MWw2bWpyVDB3UDRXeXAxZGxSTmRnS1M0NlMzU1hxYkNTdUpZamE3UktGcVlzUmpqMDVQRHBFRXpuSVRVVTZNUHowQ2VOZ0tVNS1rdmwyamlKVlhCMXVNUjdLQjd3Si0zYWk3SGd1MzQzQmtJMUpTcHlad0hVVzd1MXdHdzdZ?oc=5",
-   "veiculo": "Gov.br",
-   "dominio": "gov.br",
-   "tipo_fonte": "oficial",
-   "coletado_em": "2026-11-27T18:18-03:00",
-   "tom": "positivo",
-   "area": "postal",
-   "destaque": "Entrega",
-   "programa": "",
-   "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "a71e8a17ea",
@@ -181,7 +169,8 @@
    "destaque": "Avanço",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "e6294e7b35",
@@ -199,6 +188,26 @@
    "destaque": "Investimento",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
+   "tambem": [],
+   "imagem_verificada": true
+  },
+  {
+   "id": "11697e88e2",
+   "quando": "2026-11-26",
+   "hora": "05:50",
+   "semana": "2026-11-23",
+   "titulo": "CEP chega a 251 favelas e comunidades de Alagoas e beneficia quase 178 mil pessoas",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU2xTRm9TQ3hfckdjWDc4S2lqZm5GQkZtc1BsT3U1NnJVbEMweERlQThZVk90ellJNDZvckw1c0J1blExSG9HdWZhREZuNXpRd1Z6cGdqMWdfM1NjbzBOMFY3ZzVSRUx0MDJVdGJxR2NzUjBvMVBIU29jb1p3SlRTcmtwVXFmSkRvVUp1RDZUcWZMX1VVU2Y3cm90OUdSZ0NtcG5Ma2lPbXB3ZVkxNEVIYmluQ1gtVFY1R3NHRDdrNnpOWTZoTW1Td1lWU3FjWHds?oc=5",
+   "veiculo": "Gov.br",
+   "dominio": "gov.br",
+   "tipo_fonte": "oficial",
+   "coletado_em": "2026-11-27T18:28-03:00",
+   "tom": "positivo",
+   "area": "postal",
+   "destaque": "Entrega",
+   "programa": "",
+   "lide": "Matéria publicada em 26/11/2026 (Gov.br). Leia a íntegra no veículo.",
+   "imagem_verificada": true,
    "tambem": []
   },
   {
@@ -235,7 +244,8 @@
    "destaque": "Investimento",
    "programa": "CEP para Todos",
    "lide": "Matéria publicada em 25/11/2026 (Gov.br), sobre o programa CEP para Todos. Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "024cd7fb12",
@@ -289,7 +299,8 @@
    "destaque": "Investimento",
    "programa": "",
    "lide": "Matéria publicada em 25/11/2026 (Gov.br). Leia a íntegra no veículo.",
-   "tambem": []
+   "tambem": [],
+   "imagem_verificada": true
   },
   {
    "id": "133768b164",
