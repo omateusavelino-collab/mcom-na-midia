@@ -1,5 +1,5 @@
 {
-  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares.",
+  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares. Itens cujo título case com excluir_se (outros ministérios) são descartados, salvo se citarem um dos termos_fortes.",
   "dias_padrao": 2,
   "reter_dias": 120,
   "max_itens": 400,
@@ -242,5 +242,6 @@
     "internacional": "\\b(\\buit\\b|internacional|bilateral|g20|brics|mercosul|exterior|cabo submarino)",
     "seguranca": "\\b(presidio|bloqueio de celular|seguranca publica|golpe|fraude digital)",
     "telecom": "\\b(5g|4g|banda larga|fibra|infovia|norte conectado|fust|anatel|telecom|conectividade|antena|satelit|espectro|telebras|internet)"
-  }
+  },
+  "excluir_se": "(— |- |\\| )ministerio d[aoe]s? (?!comunicacoes)|\\bmec\\b|ministro da educacao|ministerio da educacao|obmep"
 }

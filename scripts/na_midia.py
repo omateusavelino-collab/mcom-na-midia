@@ -278,6 +278,7 @@ def main():
         'dest': [(n, re.compile(r)) for n, r in cfg['destaques']],
         'prog': [(n, re.compile(r)) for n, r in cfg['programas'].items()],
         'forte': re.compile('|'.join(re.escape(t) for t in cfg['termos_fortes'])),
+        'fora': re.compile(cfg['excluir_se']) if cfg.get('excluir_se') else None,
     }
     aprovar, excluir = ler_lista(caminho('config', 'aprovar.txt')), ler_lista(caminho('config', 'excluir.txt'))
 
@@ -293,6 +294,9 @@ def main():
             continue  # fora da lista de fontes confiáveis
         if it['origem'] == 'feed' and not rx['forte'].search(norm(it['titulo'] + ' ' + it['desc'])):
             continue  # feed direto: só entra se tratar do MCom ou de um programa
+        tn = norm(it['titulo'])
+        if rx['fora'] and rx['fora'].search(tn) and not rx['forte'].search(tn):
+            continue  # notícia de outro ministério (ex.: MEC) que veio na busca
         chave_id = ident(it['link'], it['titulo'])
         if chave_id in vistos:
             continue
@@ -354,7 +358,11 @@ def main():
     publicar += aprovados
     revisar = [x for x in revisar if x not in aprovados]
 
-    publicar = [x for x in publicar if x['quando'] >= limite_ret and not bloqueado(x)]
+    def outro_orgao(x):
+        tn = norm(x['titulo'])
+        return bool(rx['fora'] and rx['fora'].search(tn) and not rx['forte'].search(tn))
+
+    publicar = [x for x in publicar if x['quando'] >= limite_ret and not bloqueado(x) and not outro_orgao(x)]
     revisar = [x for x in revisar if x['quando'] >= limite_ret and not bloqueado(x)]
     for x in publicar:
         x.setdefault('_peso', cfg['fontes'].get(x.get('dominio', ''), {}).get('peso', 3))
