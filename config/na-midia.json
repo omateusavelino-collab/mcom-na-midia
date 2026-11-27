@@ -1,5 +1,5 @@
 {
-  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares. Itens cujo título case com excluir_se (outros ministérios) são descartados, salvo se citarem um dos termos_fortes. Fotos só são usadas de fontes_imagem_livre (licença livre ou governo), sempre com crédito; fotos com crédito que case com imagem_bloqueio são ignoradas.",
+  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares. Itens cujo título case com excluir_se (outros ministérios) são descartados, salvo se citarem um dos termos_fortes. Fotos só são usadas de fontes_imagem_livre (licença livre ou governo), sempre com crédito; fotos com crédito que case com imagem_bloqueio são ignoradas. Itens que casem com bloqueio_sempre (temas impróprios, escândalos pessoais e tragédias) são descartados sempre, mesmo com palavra positiva ou vindos de canal oficial.",
   "dias_padrao": 2,
   "reter_dias": 120,
   "max_itens": 400,
@@ -252,5 +252,6 @@
     "senado.leg.br",
     "camara.leg.br"
   ],
-  "imagem_bloqueio": "direitos reservados|reuters|\\bafp\\b|ap photo|getty|shutterstock|folhapress|estadao conteudo|agencia o globo"
+  "imagem_bloqueio": "direitos reservados|reuters|\\bafp\\b|ap photo|getty|shutterstock|folhapress|estadao conteudo|agencia o globo",
+  "bloqueio_sempre": "\\b(porn|nudez|sexual|bacanal|prostitu|assedi|estupr|pedofil|importunacao|propina|nepotism|corrup|lavagem de dinheiro|peculato|bebedeira|embriag|cocaina|maconha|trafico de|agredi|agressao|agressoes|espanc|briga generalizada|falec|tragedi|homicid|assassin|suicid|baleado|tiroteio|xingament|racism|racista|homofob|misogin|machis|constrang|vexame|bafafa|barraco|suruba|garota de programa|abuso sexual)|\\b(orgias?|putaria|nudes?|sexo|bebad[oa]s?|drogas?|socos?|tapas?|mortes?|mort[oa]s?|morre|morreu|morreram|obitos?|acidentes?|ofensas?|ofendeu|gafes?)\\b"
 }

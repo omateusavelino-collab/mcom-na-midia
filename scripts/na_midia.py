@@ -368,13 +368,14 @@ def main():
         'prog': [(n, re.compile(r)) for n, r in cfg['programas'].items()],
         'forte': re.compile('|'.join(re.escape(t) for t in cfg['termos_fortes'])),
         'fora': re.compile(cfg['excluir_se']) if cfg.get('excluir_se') else None,
+        'bloq': re.compile(cfg['bloqueio_sempre']) if cfg.get('bloqueio_sempre') else None,
     }
     aprovar, excluir = ler_lista(caminho('config', 'aprovar.txt')), ler_lista(caminho('config', 'excluir.txt'))
 
     def bloqueado(it):
         return any(x == it['id'] or x in it['link'] for x in excluir)
 
-    log, novos, vistos = [], [], set()
+    log, novos, vistos, bloqueados_tema = [], [], set(), []
     for it in list(coletar_google(cfg, dias, log)) + list(coletar_feeds(cfg, log)):
         if not it['titulo'] or not it['data'] or it['data'] < limite_coleta:
             continue
@@ -386,6 +387,9 @@ def main():
         tn = norm(it['titulo'])
         if rx['fora'] and rx['fora'].search(tn) and not rx['forte'].search(tn):
             continue  # notícia de outro ministério (ex.: MEC) que veio na busca
+        if rx['bloq'] and rx['bloq'].search(norm(it['titulo'] + ' ' + it['desc'])):
+            bloqueados_tema.append(it['titulo'])
+            continue  # tema impróprio: nunca entra, nem na revisão
         chave_id = ident(it['link'], it['titulo'])
         if chave_id in vistos:
             continue
@@ -449,10 +453,12 @@ def main():
 
     def outro_orgao(x):
         tn = norm(x['titulo'])
+        if rx['bloq'] and rx['bloq'].search(norm(x['titulo'] + ' ' + x.get('lide', ''))):
+            return True
         return bool(rx['fora'] and rx['fora'].search(tn) and not rx['forte'].search(tn))
 
     publicar = [x for x in publicar if x['quando'] >= limite_ret and not bloqueado(x) and not outro_orgao(x)]
-    revisar = [x for x in revisar if x['quando'] >= limite_ret and not bloqueado(x)]
+    revisar = [x for x in revisar if x['quando'] >= limite_ret and not bloqueado(x) and not outro_orgao(x)]
     enriquecer_imagens(publicar, cfg, log)
     for x in publicar:
         x.setdefault('_peso', cfg['fontes'].get(x.get('dominio', ''), {}).get('peso', 3))
@@ -480,7 +486,10 @@ def main():
               f'- Coletados (fontes confiáveis): **{len(novos)}**',
               f'- Notícias positivas novas: **{novos_pub}**  ·  Total no painel: **{len(publicar)}**',
               f'- Na fila de revisão: **{len(revisar)}** (aprove pelo id em `config/aprovar.txt`)', '',
+              f'- Bloqueados por tema impróprio: **{len(bloqueados_tema)}**', '',
               '### Fontes consultadas'] + [f'- {l}' for l in log]
+    if bloqueados_tema:
+        resumo += ['', '### Bloqueados por tema'] + [f'- {t[:110]}' for t in bloqueados_tema[:20]]
     if revisar:
         resumo += ['', '### A revisar', '| id | data | veículo | título |', '|---|---|---|---|']
         resumo += [f'| `{x["id"]}` | {x["quando"]} | {x["veiculo"]} | {x["titulo"][:90]} |' for x in revisar[:20]]
