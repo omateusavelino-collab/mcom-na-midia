@@ -11,6 +11,7 @@ agrupa a mesma pauta publicada por vários veículos e grava:
 Só usa a biblioteca padrão do Python. Opcional: classificação por modelo de linguagem
 compatível com a API OpenAI (Microsoft Foundry / Azure OpenAI), pelas variáveis LLM_URL, LLM_KEY e LLM_MODEL.
 """
+import base64
 import hashlib
 import html
 import json
@@ -114,6 +115,92 @@ def tokens(t):
 def ident(link, titulo):
     base = norm(titulo)[:90] or link
     return hashlib.sha1(base.encode()).hexdigest()[:10]
+
+
+# ---------------------------------------------------------------- imagens
+def resolver_google(url):
+    """Converte o link intermediário do Google Notícias no endereço real da matéria."""
+    if 'news.google.com' not in url:
+        return url
+    m = re.search(r'/articles/([^?/]+)', url)
+    if not m:
+        return url
+    gid = m.group(1)
+    try:  # formato antigo: o endereço vem codificado no próprio id
+        bruto = base64.urlsafe_b64decode(gid + '=' * (-len(gid) % 4))
+        achou = re.search(rb'https?://[\x21-\x7e]+', bruto)
+        if achou and not bruto[4:].startswith(b'AU_yqL'):
+            return achou.group(0).decode('ascii', 'ignore').rstrip('\x01\xd2')
+    except (ValueError, TypeError):
+        pass
+    try:  # formato atual: pede ao Google a decodificação
+        pg = baixar(f'https://news.google.com/rss/articles/{gid}', 20).decode('utf-8', 'ignore')
+        sg = re.search(r'data-n-a-sg="([^"]+)"', pg).group(1)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', pg).group(1)
+        req_obj = ['garturlreq', [['X', 'X', ['X', 'X'], None, None, 1, 1, 'US:en', None, 1, None, None, None, None, None, 0, 1],
+                                  'X', 'X', 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], gid, int(ts), sg]
+        corpo = urllib.parse.urlencode({'f.req': json.dumps([[['Fbv4je', json.dumps(req_obj), None, 'generic']]])}).encode()
+        req = urllib.request.Request('https://news.google.com/_/DotsSplashUi/data/batchexecute', data=corpo, method='POST',
+                                     headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            txt = r.read().decode('utf-8', 'ignore')
+        bloco = json.loads(txt.split('\n\n')[1])
+        return json.loads(bloco[0][2])[1]
+    except Exception:  # noqa: BLE001 - sem decodificar, fica sem foto
+        return url
+
+
+def meta(html_txt, nome):
+    for padrao in (rf'<meta[^>]+(?:property|name)=["\']{nome}["\'][^>]*content=["\']([^"\']+)',
+                   rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']{nome}["\']'):
+        m = re.search(padrao, html_txt, re.I)
+        if m:
+            return html.unescape(m.group(1)).strip()
+    return ''
+
+
+GENERICA = re.compile(r'logo|marca|brasao|default|padrao|placeholder|og-image|share|favicon|sprite', re.I)
+
+
+def buscar_imagem(it, rx_bloq):
+    """Pega a foto de capa (og:image) e o crédito. Só é chamada para fontes de licença livre."""
+    real = resolver_google(it['link'])
+    if 'news.google.com' in real:
+        return None
+    try:
+        pg = baixar(real, 20)[:800_000].decode('utf-8', 'ignore')
+    except Exception:  # noqa: BLE001
+        return None
+    img = meta(pg, 'og:image') or meta(pg, 'twitter:image')
+    if not img or GENERICA.search(img.rsplit('/', 1)[-1]):
+        return None
+    img = urllib.parse.urljoin(real, img)
+    if not img.startswith('https://'):
+        return None
+    cred = ''
+    m = re.search(r'(?:Foto|Fotos|Imagem|Cr[ée]dito)\s*:\s*([^<\n"]{3,90})', pg)
+    if m:
+        cred = limpa_html(m.group(1)).strip(' .')
+    if cred and rx_bloq.search(norm(cred)):
+        return None  # foto de agência privada ou com direitos reservados
+    return {'link_real': real, 'imagem': img, 'credito_imagem': cred or f'Divulgação/{it["veiculo"]}'}
+
+
+def enriquecer_imagens(itens, cfg, log, limite=40):
+    livres = cfg.get('fontes_imagem_livre', [])
+    rx_bloq = re.compile(cfg.get('imagem_bloqueio') or r'$^')
+    alvo = [x for x in itens if not x.get('imagem_verificada')
+            and any(x.get('dominio', '') == d or x.get('dominio', '').endswith('.' + d) for d in livres)][:limite]
+    ok = 0
+    for x in alvo:
+        r = buscar_imagem(x, rx_bloq)
+        x['imagem_verificada'] = True
+        if r:
+            x['link'] = r['link_real']
+            x['imagem'], x['credito_imagem'] = r['imagem'], r['credito_imagem']
+            ok += 1
+    if alvo:
+        log.append(f'Fotos: {ok} de {len(alvo)} notícias de fontes livres')
 
 
 # ---------------------------------------------------------------- coleta
@@ -254,6 +341,8 @@ def agrupar(itens):
             it.setdefault('tambem', [])
             final.append(it)
             continue
+        if not par.get('imagem') and it.get('imagem'):
+            par['imagem'], par['credito_imagem'] = it['imagem'], it.get('credito_imagem', '')
         vistos = {par['veiculo']} | {t['veiculo'] for t in par['tambem']}
         for t in [{'veiculo': it['veiculo'], 'link': it['link']}] + it.get('tambem', []):
             if t['veiculo'] not in vistos:
@@ -364,6 +453,7 @@ def main():
 
     publicar = [x for x in publicar if x['quando'] >= limite_ret and not bloqueado(x) and not outro_orgao(x)]
     revisar = [x for x in revisar if x['quando'] >= limite_ret and not bloqueado(x)]
+    enriquecer_imagens(publicar, cfg, log)
     for x in publicar:
         x.setdefault('_peso', cfg['fontes'].get(x.get('dominio', ''), {}).get('peso', 3))
     publicar = agrupar(publicar)

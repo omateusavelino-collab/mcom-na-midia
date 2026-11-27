@@ -1,5 +1,5 @@
 {
-  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares. Itens cujo título case com excluir_se (outros ministérios) são descartados, salvo se citarem um dos termos_fortes.",
+  "_leia": "Configuração do radar Na Mídia. Termos são comparados sem acento e em minúsculas. Notícias do Google Notícias já vêm das consultas sobre o MCom; as dos feeds diretos só entram se citarem um dos termos_fortes. Os padrões de tom, destaque e área são expressões regulares. Itens cujo título case com excluir_se (outros ministérios) são descartados, salvo se citarem um dos termos_fortes. Fotos só são usadas de fontes_imagem_livre (licença livre ou governo), sempre com crédito; fotos com crédito que case com imagem_bloqueio são ignoradas.",
   "dias_padrao": 2,
   "reter_dias": 120,
   "max_itens": 400,
@@ -243,5 +243,14 @@
     "seguranca": "\\b(presidio|bloqueio de celular|seguranca publica|golpe|fraude digital)",
     "telecom": "\\b(5g|4g|banda larga|fibra|infovia|norte conectado|fust|anatel|telecom|conectividade|antena|satelit|espectro|telebras|internet)"
   },
-  "excluir_se": "(— |- |\\| )ministerio d[aoe]s? (?!comunicacoes)|\\bmec\\b|ministro da educacao|ministerio da educacao|obmep"
+  "excluir_se": "(— |- |\\| )ministerio d[aoe]s? (?!comunicacoes)|\\bmec\\b|ministro da educacao|ministerio da educacao|obmep",
+  "fontes_imagem_livre": [
+    "agenciabrasil.ebc.com.br",
+    "agenciagov.ebc.com.br",
+    "ebc.com.br",
+    "gov.br",
+    "senado.leg.br",
+    "camara.leg.br"
+  ],
+  "imagem_bloqueio": "direitos reservados|reuters|\\bafp\\b|ap photo|getty|shutterstock|folhapress|estadao conteudo|agencia o globo"
 }
