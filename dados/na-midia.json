@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-11-28T14:54-03:00",
+ "atualizado_em": "2026-11-29T15:26-03:00",
  "janela_dias": 2,
- "total": 30,
+ "total": 32,
  "itens": [
   {
    "id": "b2aef8e24d",
@@ -75,6 +75,24 @@
    "programa": "",
    "lide": "Matéria publicada em 27/11/2026 (Gov.br). Leia a íntegra no veículo.",
    "imagem_verificada": true,
+   "tambem": []
+  },
+  {
+   "id": "53fe7e0d0a",
+   "quando": "2026-11-27",
+   "hora": "13:14",
+   "semana": "2026-11-23",
+   "titulo": "MCom destina R$ 250 milhões a financiamento de pequenos provedores de internet",
+   "link": "https://telesintese.com.br/mcom-destina-r-250-milhoes-a-financiamento-de-pequenos-provedores-de-internet/",
+   "veiculo": "Tele.Síntese",
+   "dominio": "telesintese.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-11-29T15:26-03:00",
+   "tom": "positivo",
+   "area": "telecom",
+   "destaque": "Investimento",
+   "programa": "Fust",
+   "lide": "Recursos do BID serão operados por agentes financeiros do Fust para expansão da banda larga fixa em até 4.436 municípios brasileiros. O post MCom destina R$ 250 milhões a financiamento de pequenos provedores de internet…",
    "tambem": []
   },
   {
@@ -188,6 +206,24 @@
    "destaque": "Entrega",
    "programa": "",
    "lide": "Matéria publicada em 26/11/2026 (Tela Viva). Leia a íntegra no veículo.",
+   "tambem": []
+  },
+  {
+   "id": "46c84365b3",
+   "quando": "2026-11-26",
+   "hora": "19:16",
+   "semana": "2026-11-23",
+   "titulo": "MCom quer 90% dos compromissos de leilões de espectro para o PNID",
+   "link": "https://teletime.com.br/26/11/2026/mcom-compromissos-leiloes-espectro-pnid/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-11-29T15:26-03:00",
+   "tom": "positivo",
+   "area": "inclusao",
+   "destaque": "Investimento",
+   "programa": "",
+   "lide": "Hermano Tercius, secretário de Telecomunicações do Ministério das Comunicações (MCom), indicou que o Plano Nacional de Inclusão Digital (PNID) deve ser orçado entre R$ 35 bilhões e R$ 40 bilhões; pasta quer vincular a…",
    "tambem": []
   },
   {
