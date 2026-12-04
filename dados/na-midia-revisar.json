@@ -1,6 +1,43 @@
 {
- "atualizado_em": "2026-12-03T09:12-03:00",
+ "atualizado_em": "2026-12-04T15:36-03:00",
  "janela_dias": 2,
- "total": 0,
- "itens": []
+ "total": 2,
+ "itens": [
+  {
+   "id": "d689527060",
+   "quando": "2026-12-03",
+   "hora": "19:41",
+   "semana": "2026-11-30",
+   "titulo": "Setor de telecom reivindica sanção integral do PLP do Fust",
+   "link": "https://teletime.com.br/03/12/2026/telecom-reivindica-sancao-plp-fust/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-04T15:36-03:00",
+   "tom": "revisar",
+   "area": "telecom",
+   "destaque": "Aprovação",
+   "programa": "Fust",
+   "lide": "Manifesto assinado pelas maiores entidades do setor de telecomunicações e tecnologia pede que proposta que impede contingenciamento do Fust e prorroga o Fust Direto até 2031 seja sancionada sem vetos pela Presidência da…",
+   "motivo": "Mistura termos positivos e negativos"
+  },
+  {
+   "id": "717abc1cc0",
+   "quando": "2026-12-02",
+   "hora": "18:26",
+   "semana": "2026-11-30",
+   "titulo": "Dino libera julgamento de denúncia contra Juscelino Filho por suposto desvio de emendas",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdE94WWJwcGNYblgtcjRNYVVsQmtiZ0x1M2p2Wk5ROWx2ZEdYSGxJOEpyaklIbVVBS3RGendOVUJ0ejliTzgtZy03UDZhMHJPTURiZm54NXZYZUl3WXNacnpfLXNNSjNWcWpNVGRudkNLX2RoOTAxd0dMODZkeHBBR2ZrNzdMMWYteXFDdTRtMW9pdEpBVFREOW9QSjFpY1RfYmExdmtvbzRoSkVfeDh0R1N0MkhPQzFNRzU2SVVjelJ3RVhhYXlLNVBIcEE3Tkl4M3JwLTlKSlBEalhzYV9kQ0dpY3hLb3MxYTJB0gHrAUFVX3lxTFB0T3hZYnBwY1huWC1yNE1hVWxCa2JnTHUzanZaTlE5bHZkR1hIbEk4SnJqSUhtVUFLdEZ6d05VQnR6OWJPOC1nLTdQNmEwck9NRGJmbng1dlhlSXdZc1pyel8tc01KM1Zxak1UZG52Q0tfZGg5MDF3R0w4NmR4cEFHZms3N0wxZi15cUN1NG0xb2l0SkFUVEQ5b1BKMWljVF9iYTF2a29vNGhKRV94OHRHU3QySE9DMU1HNTZJVWN6UndFWGFheUs1UEhwQTdOSXgzcnAtOUpKUERqWHNhX2RDR2ljeEtvczFhMkE?oc=5",
+   "veiculo": "Valor Econômico",
+   "dominio": "valor.globo.com",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-04T15:36-03:00",
+   "tom": "revisar",
+   "area": "institucional",
+   "destaque": "Investimento",
+   "programa": "",
+   "lide": "Matéria publicada em 02/12/2026 (Valor Econômico). Leia a íntegra no veículo.",
+   "motivo": "Mistura termos positivos e negativos"
+  }
+ ]
 }
