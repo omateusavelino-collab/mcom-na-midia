@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-05T15:34-03:00",
+ "atualizado_em": "2026-12-06T15:26-03:00",
  "janela_dias": 2,
- "total": 63,
+ "total": 66,
  "itens": [
   {
    "id": "b240e6da42",
@@ -25,6 +25,25 @@
    "tambem": []
   },
   {
+   "id": "95d9eb0e5f",
+   "quando": "2026-12-04",
+   "hora": "22:50",
+   "semana": "2026-11-30",
+   "titulo": "Com apoio da Prefeitura de São Paulo, Fórum BR+ debate inovação e pesquisa na indústria criativa em São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYmh2bkJEeDR6eURWNEJFeUF4NW5UVlRzb0JpZ1RNYW41cGZDUmlKYWRFd2N4a1ZMdlNfTGFKSF9tRVZnanUyc3pNaW12dEdfNk50OGdUYjF0OUZUYUtCZ0p4aFE5UnBvX2hTeFRYVld2dTZPRUdsTWtrVm93MFM2ZkV6alktLTBCVXpFRGdXVW44UGpUcktPcFZXd2ozN0JnblVDZnpaVGVudk1ZYjBKOTlibUQyUmVEUTRnTS1reXdUZHBiTUt6WEd6U1lKdnRKbmdudW9uYjd1bmN5Ykk1LTNHTnMzcldNc2llbHI2U2hoQ0RTZ2tFXzJPOFJrZDRSbWRBUkN3RUN1WVhG?oc=5",
+   "veiculo": "Gov.br",
+   "dominio": "gov.br",
+   "tipo_fonte": "oficial",
+   "coletado_em": "2026-12-06T15:26-03:00",
+   "tom": "positivo",
+   "area": "institucional",
+   "destaque": "Notícia",
+   "programa": "",
+   "lide": "Matéria publicada em 04/12/2026 (Gov.br). Leia a íntegra no veículo.",
+   "imagem_verificada": true,
+   "tambem": []
+  },
+  {
    "id": "100fd8ac4d",
    "quando": "2026-12-04",
    "hora": "21:07",
@@ -40,6 +59,24 @@
    "destaque": "Notícia",
    "programa": "",
    "lide": "Matéria publicada em 04/12/2026 (Tele.Síntese). Leia a íntegra no veículo.",
+   "tambem": []
+  },
+  {
+   "id": "8b059bb55c",
+   "quando": "2026-12-04",
+   "hora": "19:51",
+   "semana": "2026-11-30",
+   "titulo": "Innova TV completa o primeiro mês de operação com aquisição de novos usuários e projeta expansão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzFYWTRUUElpeEtQQkxRT21RUHlMdUQ5Z2hCa290bmlfTW9VMUNLU2ZXdVM4a2xwS3Y0dzhYZFhaU2x4ajdOeDJhUXhuZ2QwZ3hTZi01UE9naERoLU4wWmlQZnNrTkdRZE5NUVlmb0dzc2MyeDdheHdTY18ySmhydnVaX2FVNlJVQnBROGpOdXd4UFh2MkFTQmlodUNqTjMwZnZBSFhUOFY1emkwUHc2V0NMWGl4cFhMdVhSM2NUVy03WDBHS3U4RV9fenU?oc=5",
+   "veiculo": "Tela Viva",
+   "dominio": "telaviva.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-06T15:26-03:00",
+   "tom": "positivo",
+   "area": "institucional",
+   "destaque": "Avanço",
+   "programa": "",
+   "lide": "Matéria publicada em 04/12/2026 (Tela Viva). Leia a íntegra no veículo.",
    "tambem": []
   },
   {
@@ -241,6 +278,24 @@
    "imagem_verificada": true,
    "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/mais-de-1-milhao-de-brasileiros-de-baixa-renda-receberam-novas-parabolicas-com-imagem-e-som-100-digitais/@@images/image-800-9fc5c1e3bfb8fed37c5663d5b75fe19f.jpeg",
    "credito_imagem": "Divulgação/EAF",
+   "tambem": []
+  },
+  {
+   "id": "2fd4a08386",
+   "quando": "2026-12-03",
+   "hora": "18:54",
+   "semana": "2026-11-30",
+   "titulo": "Jader Filho é cotado para assumir Ministério das Comunicações no Lula 4",
+   "link": "https://telesintese.com.br/jader-filho-e-cotado-para-assumir-ministerio-das-comunicacoes-no-lula-4/",
+   "veiculo": "Tele.Síntese",
+   "dominio": "telesintese.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-06T15:26-03:00",
+   "tom": "positivo",
+   "area": "institucional",
+   "destaque": "Anúncio",
+   "programa": "",
+   "lide": "Ex-ministro das Cidades e empresário do setor de comunicação, paraense poderá ter seu nome anunciado por Lula neste sábado (5) O post Jader Filho é cotado para assumir Ministério das Comunicações no Lula 4 apareceu…",
    "tambem": []
   },
   {
