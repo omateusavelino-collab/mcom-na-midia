@@ -1,8 +1,26 @@
 {
- "atualizado_em": "2026-12-13T22:31-03:00",
+ "atualizado_em": "2026-12-15T04:14-03:00",
  "janela_dias": 2,
- "total": 4,
+ "total": 5,
  "itens": [
+  {
+   "id": "07f2975389",
+   "quando": "2026-12-12",
+   "hora": "10:18",
+   "semana": "2026-12-07",
+   "titulo": "Na reta final, Congresso tem movimentação intensa",
+   "link": "https://teletime.com.br/12/12/2026/na-reta-final-congresso-tem-movimentacao-intensa/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-15T04:14-03:00",
+   "tom": "revisar",
+   "area": "inclusao",
+   "destaque": "Aprovação",
+   "programa": "Fust",
+   "lide": "Câmara e Senado têm avanços importantes na agenda digital, taxação das big techs, aprovação da Lei do Streaming, Fust nas escolas, celulares em presídios, comnbate a fraudes, orçamento, urbanização entre outros temas…",
+   "motivo": "Mistura termos positivos e negativos"
+  },
   {
    "id": "a90bf8580c",
    "quando": "2026-12-07",
