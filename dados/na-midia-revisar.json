@@ -1,8 +1,26 @@
 {
- "atualizado_em": "2026-12-17T13:12-03:00",
+ "atualizado_em": "2026-12-18T13:00-03:00",
  "janela_dias": 2,
- "total": 5,
+ "total": 6,
  "itens": [
+  {
+   "id": "8cb28f440a",
+   "quando": "2026-12-17",
+   "hora": "21:49",
+   "semana": "2026-12-14",
+   "titulo": "Congresso derruba vetos e Fust Direto é prorrogado",
+   "link": "https://teletime.com.br/17/12/2026/congresso-derruba-vetos-e-fust-direto-e-prorrogado/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-18T13:00-03:00",
+   "tom": "revisar",
+   "area": "telecom",
+   "destaque": "Avanço",
+   "programa": "Fust",
+   "lide": "Vetos derrubados também asseguram que o fundo não será contingenciado e que metade do orçamento do fundo de universalização poderão ser aplicados em projetos não-reembolsáveis.",
+   "motivo": "Mistura termos positivos e negativos"
+  },
   {
    "id": "07f2975389",
    "quando": "2026-12-12",
