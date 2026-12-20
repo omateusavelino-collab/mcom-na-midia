@@ -1,8 +1,26 @@
 {
- "atualizado_em": "2026-12-19T12:17-03:00",
+ "atualizado_em": "2026-12-20T12:29-03:00",
  "janela_dias": 2,
- "total": 148,
+ "total": 153,
  "itens": [
+  {
+   "id": "d37e1c0591",
+   "quando": "2026-12-20",
+   "hora": "08:10",
+   "semana": "2026-12-14",
+   "titulo": "Internet 5G tem faixa liberada em 45 municípios do MA; cobertura 4G chega a 17 localidades do interior do estado",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSGNLRDMwX1BhWXY1UTJiOE81MGs1LVVWMmozVjZVMmM0NFA0dFJXX2lzNXdZWDZDX3Z6RzlDeWh6c1o3Ni1xMWVQRk5zWjdMSUJVdjlKQXQtdWhGY3pJam1scV91QTRJb1haTURaZmU1alJCUEtydEp4cmE3dzh3T0ZHVGNEY1ZOcWhrMGgtRXI0YjdLRExhU0VlS1ZIQ0dsNFpmNFVUb0VpUDd5b2hMclNqT2gzYTd3OWlPTnRFSTMtdzlMRmktNHBFU0x5OHJPczBfdkV2Zm9TUXVFWGJJZkVRZnU3QUtaVVJCMkhXUUpIQk5kZFFpdXZqWHU5d9IBjAJBVV95cUxPN0Njb19nZU5qUG1TdUdQemNjazJYb01USExmRVZVVFRuQzl0N3E4Q0RkU0RmQzNzZ3BwMXVqWG1kMDBxNXJ1MlppLWpFT19yVDJEc3ZKUjRsZnpWb3hLTkZGYzFhdUMtRTM3NTBTRDJqclh4Z044V0xXc3F4Z3g4SUtiYWNJdUlLZ05IUlN5TkNPRi1tSi1vdnZHTXk5Zl8yd2xIZ2xPNmdJMmFNQUY2STdrcm1tSFE5NVpiNmRGLUhGdUdTZ3UxQ1JtRmRmZzBxVm9UMk1OWU1NTU41VjlOTVU4ZnZWZktzdWJLOU1wVG1aVnF1T0RRbzNkMlVzOUtsWmlOUks0dnZ0SzRz?oc=5",
+   "veiculo": "g1",
+   "dominio": "g1.globo.com",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "positivo",
+   "area": "telecom",
+   "destaque": "Entrega",
+   "programa": "Leilão 5G",
+   "lide": "Matéria publicada em 20/12/2026 (g1), sobre o programa Leilão 5G. Leia a íntegra no veículo.",
+   "tambem": []
+  },
   {
    "id": "2bcbebce57",
    "quando": "2026-12-19",
@@ -22,6 +40,24 @@
    "imagem_verificada": true,
    "imagem": "https://imagens.ebc.com.br/kxevfz3y2uTKBYU6TztwWiO6XvY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/adobestock_517566621.jpeg?itok=pbCwAzfL",
    "credito_imagem": "Smolaw11/AdobeStock",
+   "tambem": []
+  },
+  {
+   "id": "2a5d58780c",
+   "quando": "2026-12-18",
+   "hora": "20:11",
+   "semana": "2026-12-14",
+   "titulo": "Edital Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzAwYm54WnkxYjcwR1A2cmM1ZVpESDZrbHZtV2JJb3RUbnU1U3d4UjdjUlJXdDJ3T2hsLXByR3FNNTFPZmFsSlFpMDMxQ185NnU1Zi1aUmZfUUh5N3dhRlFCYkVWTU1xWlkzMWM2RzFyNDRuVTJxZ0syWXVCVGl5b2hiVUJwZGpOdWFBWC1QVnY5bml2eGZ0ZXVUN2hrTFVDX3FBYmNKVlpHanYyUHVGVw?oc=5",
+   "veiculo": "Tela Viva",
+   "dominio": "telaviva.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "positivo",
+   "area": "institucional",
+   "destaque": "Investimento",
+   "programa": "",
+   "lide": "Matéria publicada em 18/12/2026 (Tela Viva). Leia a íntegra no veículo.",
    "tambem": []
   },
   {
@@ -125,6 +161,24 @@
    "tambem": []
   },
   {
+   "id": "08da55b55c",
+   "quando": "2026-12-18",
+   "hora": "11:29",
+   "semana": "2026-12-14",
+   "titulo": "Conexis celebra derrubada de vetos do Fust e continuidade de projetos",
+   "link": "https://teletime.com.br/18/12/2026/conexis-fust-vetos/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "positivo",
+   "area": "telecom",
+   "destaque": "Notícia",
+   "programa": "Fust",
+   "lide": "Com a derrubada dos vetos, o Fust Direto fica prorrogado até 2031. O mecanismo perderia a validade em 31 de dezembro. Conexis comemorou decisão do Congresso e apontou que decisão garante a continuidade de projetos",
+   "tambem": []
+  },
+  {
    "id": "c639acee0d",
    "quando": "2026-12-18",
    "hora": "11:20",
@@ -140,6 +194,24 @@
    "destaque": "Notícia",
    "programa": "Norte Conectado",
    "lide": "Matéria publicada em 18/12/2026 (Convergência Digital), sobre o programa Norte Conectado. Leia a íntegra no veículo.",
+   "tambem": []
+  },
+  {
+   "id": "f8cf329e8b",
+   "quando": "2026-12-18",
+   "hora": "10:54",
+   "semana": "2026-12-14",
+   "titulo": "MCom define uso de saldo do 5G e inclui equipamentos da TV 3.0",
+   "link": "https://telesintese.com.br/mcom-define-uso-de-saldo-do-5g-e-inclui-equipamentos-da-tv-3-0/",
+   "veiculo": "Tele.Síntese",
+   "dominio": "telesintese.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "positivo",
+   "area": "radiodifusao",
+   "destaque": "Investimento",
+   "programa": "TV 3.0",
+   "lide": "Diretrizes são estabelecidas após Anatel aprovar R$ 1,655 bilhão para conversores de televisão e data center de IA operado pela Telebras. O post MCom define uso de saldo do 5G e inclui equipamentos da TV 3.0 apareceu…",
    "tambem": []
   },
   {
@@ -161,6 +233,24 @@
    "imagem_verificada": true,
    "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/funttel-libera-ate-r-213-milhoes-para-financiar-inovacao-e-fortalecer-empresas-brasileiras-de-telecomunicacoes/@@images/image-800-79aeef473e2b95f854ed82dcb01c412b.jpeg",
    "credito_imagem": "Marcello Casal/Agência Brasil",
+   "tambem": []
+  },
+  {
+   "id": "d93d78e433",
+   "quando": "2026-12-18",
+   "hora": "08:37",
+   "semana": "2026-12-14",
+   "titulo": "MCom define diretrizes para aplicar saldo dos compromissos do leilão 5G",
+   "link": "https://teletime.com.br/18/12/2026/mcom-saldo-compromissos-5g/",
+   "veiculo": "TELETIME",
+   "dominio": "teletime.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "positivo",
+   "area": "radiodifusao",
+   "destaque": "Entrega",
+   "programa": "TV 3.0",
+   "lide": "Segundo portaria do MCom, recursos remanescentes após a execução de compromissos pela EAF poderão ser usados em projetos de telecom e de inclusão digital do governo, na distribuição de kits de TV 3.0 para beneficiários…",
    "tambem": []
   },
   {

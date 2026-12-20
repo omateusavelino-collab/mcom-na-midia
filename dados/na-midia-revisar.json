@@ -1,8 +1,26 @@
 {
- "atualizado_em": "2026-12-19T12:17-03:00",
+ "atualizado_em": "2026-12-20T12:29-03:00",
  "janela_dias": 2,
- "total": 6,
+ "total": 7,
  "itens": [
+  {
+   "id": "e741335193",
+   "quando": "2026-12-18",
+   "hora": "10:02",
+   "semana": "2026-12-14",
+   "titulo": "Congresso derruba todos os vetos à Lei do Fust",
+   "link": "https://telesintese.com.br/congresso-derruba-todos-os-vetos-a-lei-do-fust/",
+   "veiculo": "Tele.Síntese",
+   "dominio": "telesintese.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-20T12:29-03:00",
+   "tom": "revisar",
+   "area": "telecom",
+   "destaque": "Investimento",
+   "programa": "Fust",
+   "lide": "Parlamentares blindam recursos do fundo contra contingenciamento, prorrogam o Fust Direto até 2031 e garantem investimentos não reembolsáveis. O post Congresso derruba todos os vetos à Lei do Fust apareceu primeiro em…",
+   "motivo": "Mistura termos positivos e negativos"
+  },
   {
    "id": "8cb28f440a",
    "quando": "2026-12-17",
