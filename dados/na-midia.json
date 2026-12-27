@@ -1,8 +1,26 @@
 {
- "atualizado_em": "2026-12-26T12:58-03:00",
+ "atualizado_em": "2026-12-27T13:45-03:00",
  "janela_dias": 2,
- "total": 170,
+ "total": 171,
  "itens": [
+  {
+   "id": "d7c81039eb",
+   "quando": "2026-12-26",
+   "hora": "17:29",
+   "semana": "2026-12-21",
+   "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDROaHBUbVB5WTFyVHBpaDlfeDdLZUl1cGYyRXpXbjM0TGJWR1VmUkRiRHBWdmR1UDlZaEdyY2xTTzBsV3d4Tk5tWGRLcUNMWGQ3QWFRbTl6M2V5U2tQT1E5bmQtelZQOEJ3cG9iTm5Pemdxak9yMDBDYWhydzlaSF9lZ0NZYUV4ajA0dV9jbWotcUthLW5fMg?oc=5",
+   "veiculo": "Poder360",
+   "dominio": "poder360.com.br",
+   "tipo_fonte": "imprensa",
+   "coletado_em": "2026-12-27T13:45-03:00",
+   "tom": "positivo",
+   "area": "institucional",
+   "destaque": "Anúncio",
+   "programa": "",
+   "lide": "Matéria publicada em 26/12/2026 (Poder360). Leia a íntegra no veículo.",
+   "tambem": []
+  },
   {
    "id": "4aae0ffdf6",
    "quando": "2026-12-23",
