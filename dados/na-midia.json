@@ -1,8 +1,29 @@
 {
- "atualizado_em": "2026-12-27T13:45-03:00",
+ "atualizado_em": "2026-12-28T17:31-03:00",
  "janela_dias": 2,
- "total": 171,
+ "total": 172,
  "itens": [
+  {
+   "id": "cd96cdfc94",
+   "quando": "2026-12-28",
+   "hora": "12:12",
+   "semana": "2026-12-28",
+   "titulo": "MCom amplia presença internacional e fortalece participação do Brasil nos debates globais sobre conectividade e transformação digital",
+   "link": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/mcom-amplia-presenca-internacional-e-fortalece-participacao-do-brasil-nos-debates-globais-sobre-conectividade-e-transformacao-digital",
+   "veiculo": "Gov.br",
+   "dominio": "gov.br",
+   "tipo_fonte": "oficial",
+   "coletado_em": "2026-12-28T17:31-03:00",
+   "tom": "positivo",
+   "area": "internacional",
+   "destaque": "Avanço",
+   "programa": "",
+   "lide": "Matéria publicada em 28/12/2026 (Gov.br). Leia a íntegra no veículo.",
+   "imagem_verificada": true,
+   "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/mcom-amplia-presenca-internacional-e-fortalece-participacao-do-brasil-nos-debates-globais-sobre-conectividade-e-transformacao-digital/@@images/image-800-9e78197e666e00cffd908e65ab97b57d.jpeg",
+   "credito_imagem": "Peter Neylon/MCom",
+   "tambem": []
+  },
   {
    "id": "d7c81039eb",
    "quando": "2026-12-26",
