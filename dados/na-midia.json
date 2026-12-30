@@ -1,28 +1,54 @@
 {
- "atualizado_em": "2026-12-29T14:39-03:00",
+ "atualizado_em": "2026-12-30T14:25-03:00",
  "janela_dias": 2,
- "total": 175,
+ "total": 176,
  "itens": [
   {
-   "id": "bddcb28775",
-   "quando": "2026-12-29",
-   "hora": "13:26",
+   "id": "2fe4cd145c",
+   "quando": "2026-12-30",
+   "hora": "12:42",
    "semana": "2026-12-28",
-   "titulo": "Brasil alcança 80% de escolas públicas com conectividade adequada para fins pedagógicos em 2026",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-alcanca-80-de-escolas-publicas-com-conectividade-adequada-para-fins-pedagogicos-em-2026",
+   "titulo": "Nos últimos 4 anos, Brasil amplia conectividade, moderniza a comunicação e leva internet a milhões de pessoas",
+   "link": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/nos-ultimos-4-anos-brasil-amplia-conectividade-moderniza-a-comunicacao-e-leva-internet-a-milhoes-de-pessoas",
    "veiculo": "Gov.br",
    "dominio": "gov.br",
    "tipo_fonte": "oficial",
-   "coletado_em": "2026-12-29T14:39-03:00",
+   "coletado_em": "2026-12-30T14:25-03:00",
+   "tom": "positivo",
+   "area": "telecom",
+   "destaque": "Entrega",
+   "programa": "",
+   "lide": "Matéria publicada em 30/12/2026 (Gov.br). Leia a íntegra no veículo.",
+   "imagem_verificada": true,
+   "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/nos-ultimos-4-anos-brasil-amplia-conectividade-moderniza-a-comunicacao-e-leva-internet-a-milhoes-de-pessoas/@@images/image-800-eb382fae4987907c334a2869a925a2e7.jpeg",
+   "credito_imagem": "Divulgação MCom",
+   "tambem": []
+  },
+  {
+   "id": "6646ea0cc0",
+   "quando": "2026-12-29",
+   "hora": "09:02",
+   "semana": "2026-12-28",
+   "titulo": "Brasil alcança 80% das escolas públicas com conectividade adequada",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+   "veiculo": "Agência Gov",
+   "dominio": "agenciagov.ebc.com.br",
+   "tipo_fonte": "oficial",
+   "coletado_em": "2026-12-30T14:25-03:00",
    "tom": "positivo",
    "area": "inclusao",
    "destaque": "Aprovação",
    "programa": "",
-   "lide": "Matéria publicada em 29/12/2026 (Gov.br). Leia a íntegra no veículo.",
+   "lide": "Matéria publicada em 29/12/2026 (Agência Gov). Leia a íntegra no veículo.",
    "imagem_verificada": true,
-   "imagem": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-alcanca-80-de-escolas-publicas-com-conectividade-adequada-para-fins-pedagogicos-em-2026/brasil-alcanca-80-de-escolas-publicas-com-conectividade-adequada-para-fins-pedagogicos-em-2026.png/@@images/94487181-2339-48c3-be91-45b8e8dd8a42.png",
-   "credito_imagem": "Divulgação / MEC",
-   "tambem": []
+   "imagem": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada/@@download/image/Escolas Conectadas.jpeg",
+   "credito_imagem": "Divulgação/Agência Gov",
+   "tambem": [
+    {
+     "veiculo": "Gov.br",
+     "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-alcanca-80-de-escolas-publicas-com-conectividade-adequada-para-fins-pedagogicos-em-2026"
+    }
+   ]
   },
   {
    "id": "d39d144ffe",
