@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-31T14:39-03:00",
+ "atualizado_em": "2027-01-01T14:51-03:00",
  "janela_dias": 2,
- "total": 180,
+ "total": 181,
  "itens": [
   {
    "id": "2aa90e2241",
@@ -22,6 +22,27 @@
    "imagem_verificada": true,
    "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/brasil-moderniza-radiodifusao-com-tv-3-0-e-amplia-acesso-ao-radio-e-a-televisao-com-3-9-mil-novas-outorgas/@@images/image-800-66d9ec7b40165d48c92eff8bf985a3af.jpeg",
    "credito_imagem": "João Lins/MCom",
+   "tambem": []
+  },
+  {
+   "id": "7a449e2483",
+   "quando": "2026-12-31",
+   "hora": "03:19",
+   "semana": "2026-12-28",
+   "titulo": "Por trás de 168,7 milhões de brasileiros conectados, conheça os profissionais que fazem a internet chegar a todo o país",
+   "link": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/por-tras-de-168-7-milhoes-de-brasileiros-conectados-conheca-os-profissionais-que-fazem-a-internet-chegar-a-todo-o-pais",
+   "veiculo": "Gov.br",
+   "dominio": "gov.br",
+   "tipo_fonte": "oficial",
+   "coletado_em": "2027-01-01T14:51-03:00",
+   "tom": "positivo",
+   "area": "telecom",
+   "destaque": "Entrega",
+   "programa": "",
+   "lide": "Matéria publicada em 31/12/2026 (Gov.br). Leia a íntegra no veículo.",
+   "imagem_verificada": true,
+   "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/por-tras-de-168-7-milhoes-de-brasileiros-conectados-conheca-os-profissionais-que-fazem-a-internet-chegar-a-todo-o-pais/@@images/image-800-9b6c0b3c2f9ad3720244e93894ff74dc.jpeg",
+   "credito_imagem": "Divulgação MCom",
    "tambem": []
   },
   {
